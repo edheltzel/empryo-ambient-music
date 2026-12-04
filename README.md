@@ -4,11 +4,32 @@ Calm, never-looping ambient music that plays inside [Empryo](https://empryo.com)
 
 The music is generated on your computer as it plays, so there is nothing to download and no track to repeat.
 
-![The player strip above the message box, with waves moving to the music](screenshots/player.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/player-dark.png">
+  <img src="screenshots/player-light.png" alt="The player strip above the message box, with waves moving to the music">
+</picture>
 
-| Style menu | Settings |
-|---|---|
-| ![Style menu with groups in two columns](screenshots/menu.png) | ![Settings window with style cards, volume and sound quality](screenshots/settings.png) |
+<table>
+<tr><th>Style menu</th><th>Settings</th></tr>
+<tr>
+<td valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/menu-dark.png">
+  <img src="screenshots/menu-light.png" alt="Style menu with groups in two columns">
+</picture>
+
+</td>
+<td valign="top">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/settings-dark.png">
+  <img src="screenshots/settings-light.png" alt="Settings with the version, noise key and style cards">
+</picture>
+
+</td>
+</tr>
+</table>
 
 ## Install
 
@@ -29,6 +50,7 @@ Or open the Morphs panel and paste this repo's `ambient-music.json` link.
 - **Pauses when you're away**, so it does not keep your computer awake.
 - **Describe your own**: ask the agent for a mood and it builds a new style.
 - **Play a link**: SoundCloud or a direct audio stream. YouTube does not play inside Empryo.
+- **Follows your theme**: colors match any Empryo theme, and the background animations are stronger on light themes so they stay visible.
 - **Shortcut**: ⌥⌘P plays or stops.
 
 ## Sound quality
