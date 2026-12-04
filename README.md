@@ -24,7 +24,7 @@ Or open the Morphs panel and paste this repo's `ambient-music.json` link.
 
 - **Player strip** above the message box: play/stop, volume, style menu, and soft waves that move with the music.
 - **22 styles** in four groups (Primordial, Kindle, Amnion, Bloom), plus **Favorites** and **Yours**.
-- **Noise colours**: white, pink, brown, or a brown-white blend, each shown with its top frequency.
+- **Noise colors**: white, pink, brown, or a brown-white blend, each shown with its top frequency.
 - **Follows your agents**: livelier while one is working, with a chime when something waits for you.
 - **Pauses when you're away**, so it does not keep your computer awake.
 - **Describe your own**: ask the agent for a mood and it builds a new style.
@@ -43,6 +43,6 @@ Or open the Morphs panel and paste this repo's `ambient-music.json` link.
 
 `publish.fish` (fish) and `publish.sh` (POSIX sh: runs in sh, bash, zsh and dash) do the same job: copy the live morph with its settings reset to defaults, then create this repo and tag the release. Both need `jq`, `git` and `gh`.
 
-## Licence
+## License
 
 MIT. See [LICENSE](LICENSE).
