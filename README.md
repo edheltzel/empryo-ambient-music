@@ -31,6 +31,19 @@ The music is generated on your computer as it plays, so there is nothing to down
 </tr>
 </table>
 
+<details>
+<summary><b>See light and dark side by side</b></summary>
+<br>
+
+<table>
+<tr><th></th><th>Dark</th><th>Light</th></tr>
+<tr><th>Player</th><td><img src="screenshots/player-dark.png" alt="Player strip on a dark theme"></td><td><img src="screenshots/player-light.png" alt="Player strip on a light theme"></td></tr>
+<tr><th>Style menu</th><td><img src="screenshots/menu-dark.png" alt="Style menu on a dark theme"></td><td><img src="screenshots/menu-light.png" alt="Style menu on a light theme"></td></tr>
+<tr><th>Settings</th><td><img src="screenshots/settings-dark.png" alt="Settings on a dark theme"></td><td><img src="screenshots/settings-light.png" alt="Settings on a light theme"></td></tr>
+</table>
+
+</details>
+
 ## Install
 
 In Empryo, install a morph from GitHub with:
