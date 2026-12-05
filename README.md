@@ -56,11 +56,13 @@ Or open the Morphs panel and paste this repo's `ambient-music.json` link.
 
 ## Features
 
-- **Player strip** above the message box: play/stop, volume, style menu, and soft waves that move with the music.
-- **22 styles** in four groups (Primordial, Kindle, Amnion, Bloom), plus **Favorites** and **Yours**.
+- **Player strip** above the message box: play/stop, volume, style menu, and soft waves that move with the music. Click its icon to open Settings.
+- **24 styles** in four groups (Primordial, Kindle, Amnion, Bloom), plus **Favorites** and **Yours**, including two white-noise rain styles for focus: Amniotic rain and Spore rain.
+- **Settings** with a side menu, search, and a style filter. The noise key and what is playing stay pinned while you scroll.
 - **Noise colors**: white, pink, brown, or a brown-white blend, each shown with its top frequency.
 - **Follows your agents**: livelier while one is working, with a chime when something waits for you.
 - **Pauses when you're away**, so it does not keep your computer awake.
+- **Quiet new windows**: a new window does not start playing unless you turn that on in Settings.
 - **Describe your own**: ask the agent for a mood and it builds a new style.
 - **Play a link**: SoundCloud or a direct audio stream. YouTube does not play inside Empryo.
 - **Follows your theme**: colors match any Empryo theme, and the background animations are stronger on light themes so they stay visible.
