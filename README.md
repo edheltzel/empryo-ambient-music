@@ -4,28 +4,21 @@ Calm, never-looping ambient music that plays inside [Empryo](https://empryo.com)
 
 The music is generated on your computer as it plays, so there is nothing to download and no track to repeat.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/player-dark.png">
-  <img src="screenshots/player-light.png" alt="The player strip above the message box, with waves moving to the music">
-</picture>
+<img src="screenshots/player-dark.png" alt="The player strip above the message box playing Amniotic rain, with waves moving to the music">
 
 <table>
 <tr><th>Style menu</th><th>Settings</th></tr>
 <tr>
 <td valign="top">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/menu-dark.png">
-  <img src="screenshots/menu-light.png" alt="Style menu with groups in two columns">
-</picture>
+<img src="screenshots/menu-dark.png" alt="Style menu with Favorites and the four style groups, Amniotic rain playing">
 
 </td>
 <td valign="top">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/settings-dark.png">
-  <img src="screenshots/settings-light.png" alt="Settings with the version, noise key and style cards">
-</picture>
+<img src="screenshots/settings-dark.png" alt="Settings with the side menu, style filter, pinned noise key, now-playing chip and style cards">
+
+<img src="screenshots/settings-behavior-dark.png" alt="Behavior settings, with new windows set not to start playing">
 
 </td>
 </tr>
@@ -40,6 +33,7 @@ The music is generated on your computer as it plays, so there is nothing to down
 <tr><th>Player</th><td><img src="screenshots/player-dark.png" alt="Player strip on a dark theme"></td><td><img src="screenshots/player-light.png" alt="Player strip on a light theme"></td></tr>
 <tr><th>Style menu</th><td><img src="screenshots/menu-dark.png" alt="Style menu on a dark theme"></td><td><img src="screenshots/menu-light.png" alt="Style menu on a light theme"></td></tr>
 <tr><th>Settings</th><td><img src="screenshots/settings-dark.png" alt="Settings on a dark theme"></td><td><img src="screenshots/settings-light.png" alt="Settings on a light theme"></td></tr>
+<tr><th>Behavior</th><td><img src="screenshots/settings-behavior-dark.png" alt="Behavior settings on a dark theme"></td><td><img src="screenshots/settings-behavior-light.png" alt="Behavior settings on a light theme"></td></tr>
 </table>
 
 </details>
