@@ -1,6 +1,15 @@
+<a href="https://empryo.com">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="screenshots/empryo-banner-light.svg">
+    <img src="screenshots/empryo-banner-dark.svg" width="840" alt="Ambient music, made for Empryo: the Empryo mote floats above the Ambient music tab">
+  </picture>
+</a>
+
 # Ambient music for Empryo
 
 Calm, never-looping ambient music that plays inside [Empryo](https://empryo.com) and follows what your agents are doing.
+
+New to Empryo? It is an AI coding harness for desktop and terminal that maps your projects, edits code by name and checks its own work. [Download it](https://empryo.com/download) or [read the docs](https://empryo.com/docs).
 
 The music is generated on your computer as it plays, so there is nothing to download and no track to repeat.
 
